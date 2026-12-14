@@ -77,3 +77,7 @@ Expected output:
 ```
 Hello, Minions!
 ```
+
+## License
+
+The LICENSE decision for this project was approved in Sprint 21 for the proposal phase. The final license choice and terms are pending operator approval. Once approved and merged, the LICENSE file will be visible in the repository root. Contributors should refer to the LICENSE file once available, or contact the project maintainers for clarification on the current licensing status. This project cannot be legally contributed to or consumed without a declared license; check back for updates as the approval process completes.
